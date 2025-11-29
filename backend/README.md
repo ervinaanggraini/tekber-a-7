@@ -41,6 +41,7 @@
 * 🌐 Configurable CORS middleware for frontend integration
 * 🐳 One-command Docker Compose
 * 🚀 NGINX & Gunicorn recipes for prod
+* 
 
 ## Why and When to use it
 
